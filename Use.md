@@ -1,0 +1,1 @@
+As of writing (11/14/2021) Kinematic Koffee only supports the minecraft bedrock format for models and animations and only works on Windows OS(Only tested on Windows 10, any other versions compatibility is unkown).
