@@ -87,4 +87,18 @@ For example of use: If the user were to set the field to 390000 and set the prev
 ***
 **Texture File**
 
+The `Texture File` is the path to the png file exported by blockbench when exporting a texture for a Bedrock model, the path can either be set by inputting it by text or using the edit button next to the textbox. This is necessary for the program to output any files.
 
+[Read limitations on the Texture file here.](https://github.com/primalugly/KinematicKoffee/wiki/Texture-Limitations)
+
+***
+**Output folder**
+
+The `Output folder` determines where the program generates the datapack and resource pack files. If unchanged the output will be set to a folder called `output` at the root of what folder the program is running in. the datapack generates as a folder under the name `datapack` and the resourcepack generates as a folder under the name `resourcepack`
+
+***
+**Tied Functions File**
+
+[``Tied Functions`` can be read in detail here.](https://github.com/primalugly/KinematicKoffee/wiki/Tied-Functions) Tied functions are optional and the program will properly run without them.
+
+***
