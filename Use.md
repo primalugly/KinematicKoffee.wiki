@@ -46,7 +46,7 @@ The name of the file must remain unedited after taking it from the vanilla minec
 ***
 **Number to start CMD from**
 
-the `Number to start CMD`(custom model data)` to` is the integer the user must input in order to determine what value custom model data generation in the previously mentioned `.json file to add CMD to` starts at. The user must input whole non-negative numbers that are less than 4,294,967,296. **If the user inputs a non number character initially or deletes all characters in the field the program will crash.** Inputting invalid characters after setting the first number in the field will automatically delete the invalid characters. 
+the `Number to start CMD`(custom model data)` to` is the integer the user must input in order to determine what value custom model data generation in the previously mentioned `.json file to add CMD to` starts at. The user must input whole non-negative numbers that are less than 1,000,000,000. Inputting invalid characters after setting the first number in the field will automatically delete the invalid characters. 
 
 For example of use: If the user were to set the field to 390000 and set the previous field to the previous `structure_block.json` example, the output item file would look like this:
 
