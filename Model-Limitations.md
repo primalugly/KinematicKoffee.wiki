@@ -1,4 +1,4 @@
-**BEDROCK MODELS BEING CREATED IN BLOCK BENCH CANNOT:
+**BEDROCK MODELS BEING CREATED IN BLOCK BENCH CANNOT:**
 - Use Per-face UV
 - Have a texture size that is not a power of 16
 - Have bones that relative to their pivot include blocks that span more than 24 voxels in the X/Y/Z
@@ -7,5 +7,3 @@
 - - Have a rotation that is not a multiple of 22.5
 - - Have a rotation greater than 90°
 - - Have size values that are not whole numbers
-
-**
