@@ -1,1 +1,90 @@
-As of writing (11/14/2021) Kinematic Koffee only supports the minecraft bedrock format for models and animations and only works on Windows OS(Only tested on Windows 10, any other versions compatibility is unkown).
+**As of writing (11/14/2021) Kinematic Koffee only supports the Minecraft Bedrock format for models and animations and only works on Windows OS(Only tested on Windows 10, any other versions compatibility is unkown).**
+
+
+***
+
+Below is an exmaple of the program in use
+
+![](https://user-images.githubusercontent.com/41960298/142347922-bef1ed59-3653-4f86-9871-a45a94983a82.png)
+
+The following is a breakdown of what everything seen does.
+
+
+***
+**Namespace**
+
+The `Namespace` inputted by the user determines the name used for selector tags in game and the name of functions. By default it is set to "kiko"
+
+***
+**Model file**
+
+The `Model File` is the path to the json file exported by blockbench when exporting a Bedrock model, the path can either be set by inputting it by text or using the edit button next to the textbox. This is necessary for the program to output any files.
+
+[Read limitations on the Model File here.](https://github.com/primalugly/KinematicKoffee/wiki/Model-Limitations)
+
+***
+**Animation file**
+
+The `Animation File` is the path to the json file exported by blockbench when exporting a Bedrock animation(s), the path can either be set by inputting it by text or using the edit button next to the textbox. This is necessary for the program to output any files.
+
+[Read limitations on the Animation File here.](https://github.com/primalugly/KinematicKoffee/wiki/Animation-Limitations)
+
+***
+**.json file to add CMD to**
+
+The `.json file to add CMD`(custom model data)` to` is the path of what vanilla minecraft item the user wishes to add the neccecary custom model data to. Below is the basic example of *structure_block.json*, an example of one of these files
+
+`file name: structure_block.json`
+```
+{
+  "parent": "block/structure_block"
+}
+```
+
+The name of the file must remain unedited after taking it from the vanilla minecraft java resources. Other overrides can exist in the file prior to use.
+
+***
+**Number to start CMD from**
+
+the `Number to start CMD`(custom model data)` to` is the integer the user must input in order to determine what value custom model data generation in the previously mentioned `.json file to add CMD to` starts at. The user must input whole non-negative numbers that are less than 4,294,967,296. **If the user inputs a non number character initially or deletes all characters in the field the program will crash.** Inputting invalid characters after setting the first number in the field will automatically delete the invalid characters. 
+
+For example of use: If the user were to set the field to 390000 and set the previous field to the previous `structure_block.json` example, the output item file would look like this:
+
+
+``Where model.geo is the name of the model, arm1, arm2, arm3, arm4 are individual bones in the model, and the namespace is set to test.``
+```
+{
+  "parent": "block/structure_block",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 390000
+      },
+      "model": "test:entity/model.geo/arm1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 390001
+      },
+      "model": "test:entity/model.geo/arm2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 390002
+      },
+      "model": "test:entity/model.geo/arm3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 390003
+      },
+      "model": "test:entity/model.geo/arm4"
+    }
+  ]
+}
+``` 
+
+***
+**Texture File**
+
+
