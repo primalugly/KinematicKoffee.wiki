@@ -99,6 +99,6 @@ The `Output folder` determines where the program generates the datapack and reso
 ***
 **Tied Functions File**
 
-[``Tied Functions`` can be read in detail here.](https://github.com/primalugly/KinematicKoffee/wiki/Tied-Functions) Tied functions are optional and the program will properly run without them.
+[``Tied Functions`` can be read on in detail here.](https://github.com/primalugly/KinematicKoffee/wiki/Tied-Functions) Tied functions are optional and the program will properly run without them.
 
 ***
