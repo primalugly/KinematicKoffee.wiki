@@ -6,4 +6,5 @@ BEDROCK MODELS BEING CREATED IN BLOCK BENCH CANNOT:**
 - - More than 1 rotation in any given axis
 - - Have a rotation that is not a multiple of 22.5
 - - Have a rotation greater than 90°
+- - Have size values that are not whole numbers
 **
