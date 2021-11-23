@@ -1,1 +1,48 @@
-***
+For Kinematic Koffee, "Tied Functions" refer to .mcfunction files that are as and at a specific animating bone at any given frame during an animation.
+
+Users can set Tied Functions via the use of a .json file.
+
+
+
+
+
+
+
+
+Where `arm2` is the name of a bone, `rotate` is the name of an animation, and where `kiko:testcripts/script1` and `kiko:testcripts/script2` are the name of Minecraft Java functions.
+
+```
+{
+	"animations":[
+		{
+			"animation_name": "rotate",
+			"bones":{
+				"arm2":{
+					"scripts":[
+					{
+					"frame_start":3.25,
+					"frame_end":6.34,
+					"function": "kiko:testscipts/script1"
+					},
+					{
+					"function": "kiko:testscipts/script2"	
+					}	
+					]
+				}
+			}
+		},
+		{
+		"animation_name": "kikoarg:all",
+		"bones":{
+				"kikoarg:root":{
+					"scripts":[
+						{
+							"function": "kiko:testscipts/script1"
+						}	
+					]
+				}
+			}
+		}
+	]
+}
+```
