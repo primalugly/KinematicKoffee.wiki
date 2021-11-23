@@ -29,8 +29,16 @@ the json file is to be set up like so
                             "frame_end": 2.50,
                             "position":[1,1,1],
                             "function": "mydatapack:tied_functions/tied_function_1"
-                        },
+                        },  -Here the user can set the frame to start running, the frame to stop running,
+                            -the position relative to the bone and it's rotation, and the function to run,
+                            -frame_start and frame_end are set in how many seconds, "position" is distance in whole
+                            -blocks, and "function" is the function to run.
+                            -
+                            -all of these aside from "function" are optional
+
                         {"function": "mydatapack:tied_functions/tied_function_2"}
+                            -here is an example of a tied function with only the
+                            -the function value.
                     ]
                 }
             }
