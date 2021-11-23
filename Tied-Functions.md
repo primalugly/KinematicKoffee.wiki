@@ -23,7 +23,16 @@ the json file is to be set up like so
                               -
                               -Alternatively the user can use "kikoarg:root" in quotes
                               -to make the function run at the root of the model.       
-              }
+                    "scripts":[
+                        {
+                            "frame_start": 1.50,
+                            "frame_end": 2.50,
+                            "position":[1,1,1],
+                            "function": "mydatapack:tied_functions/tied_function_1"
+                        },
+                        {"function": "mydatapack:tied_functions/tied_function_2"}
+                    ]
+                }
             }
         },
         {
