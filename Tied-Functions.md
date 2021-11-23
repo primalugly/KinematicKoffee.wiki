@@ -16,7 +16,15 @@ the json file is to be set up like so
             -
             -Alternatively the user can put "kikoarg:all" in quotes
             -to make the function run during any animation
-
+            "bones":{
+               "bone_name":{  -The user replace "bone_name" with the name of the 
+                              -bone they want the function to run at, it 
+                              -must contain no spaces and must be surrounded by quotes.
+                              -
+                              -Alternatively the user can use "kikoarg:root" in quotes
+                              -to make the function run at the root of the model.       
+              }
+            }
         },
         {
             -The user can add as many animations to have tied functions,
