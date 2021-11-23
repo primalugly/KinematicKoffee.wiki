@@ -23,7 +23,7 @@ the json file is to be set up like so
                               -
                               -Alternatively the user can use "kikoarg:root" in quotes
                               -to make the function run at the root of the model.       
-                    "scripts":[
+                    "functions":[
                         {
                             "frame_start": 1.50,
                             "frame_end": 2.50,
@@ -53,7 +53,7 @@ the json file is to be set up like so
 
 
 
-
+Below is an functioning example of the a tied functions file.
 
 Where `arm2` is the name of a bone, `rotate` is the name of an animation, and where `kiko:testcripts/script1` and `kiko:testcripts/script2` are the name of Minecraft Java functions.
 
@@ -64,7 +64,7 @@ Where `arm2` is the name of a bone, `rotate` is the name of an animation, and wh
 			"animation_name": "rotate",
 			"bones":{
 				"arm2":{
-					"scripts":[
+					"functions":[
 					{
 					"frame_start":3.25,
 					"frame_end":6.34,
