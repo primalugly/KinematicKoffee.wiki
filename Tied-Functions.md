@@ -1,9 +1,20 @@
 For Kinematic Koffee, "Tied Functions" refer to .mcfunction files that are as and at a specific animating bone at any given frame during an animation.
 
-Users can set Tied Functions via the use of a .json file.
+Users can set Tied Functions via the use of a json file.
 
+the json file is to be set up like so
 
+```
+{
+   "animations:"[
+        {
+            "animation_name": "anim_name"
+                    `here the user can set the name of the animation they wish for the function to run in, it must contain no spaces and must be surronded by quotes`
 
+        }
+    ]
+}
+```
 
 
 
