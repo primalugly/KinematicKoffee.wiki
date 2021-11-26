@@ -1,6 +1,6 @@
 ![](https://user-images.githubusercontent.com/41960298/143529505-4e10b15b-3275-4ccc-850d-88beca65856d.png)
 
-Welcome to the KinematicKoffee wiki!
+Welcome to the Kinematic Koffee wiki!
 
 ***
 
@@ -14,6 +14,8 @@ Root Pages:
 [Tied Functions](https://github.com/primalugly/KinematicKoffee/wiki/Tied-Functions)
 
 [Where to get help for Kinematic Koffee](https://github.com/primalugly/KinematicKoffee/wiki/Where-to-get-help)
+
+[Known Bugs](https://github.com/primalugly/KinematicKoffee/wiki/Known-Bugs)
 
 ***
 
