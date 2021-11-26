@@ -6,7 +6,7 @@ In order to kill the generated model, the player must target the model with `typ
 
 ***
 
-In order to allow the generated model to start doing a specific animation, the player must target the model with `type=minecraft:marker,tag=(namespace).(model name).root`, then run the function `(namespace):animations/(model name)/(animation)/start` at the entity
+In order to make generated model start doing a specific animation, the player must target the model with `type=minecraft:marker,tag=(namespace).(model name).root`, then run the function `(namespace):animations/(model name)/(animation)/start` at the entity
 
 for an example, where "kiko" is the `namespace`, "test_model" is the `model name` and "test_animation" is the `animation name`
 
