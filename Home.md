@@ -13,6 +13,8 @@ Root Pages:
 
 [Tied Functions](https://github.com/primalugly/KinematicKoffee/wiki/Tied-Functions)
 
+[Where to get help for Kinematic Koffee](https://github.com/primalugly/KinematicKoffee/wiki/Where-to-get-help)
+
 ***
 
 Credits:
