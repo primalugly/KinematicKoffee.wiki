@@ -36,4 +36,4 @@ execute as @e[type=minecraft:marker,tag=kiko.test_model.root,tag=tag=kiko.animat
 
 ***
 
-To target the model in general, the user is to use `(namespace).animation.(animation name)` as the selector tag and `minecraft:marker` as their type selector
+To target the model in general, the user is to use `(namespace).(model name).root` as the selector tag and `minecraft:marker` as their type selector
