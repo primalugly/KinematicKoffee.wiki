@@ -21,6 +21,8 @@ Credits:
 
 **TheNuclearNexus** - Creator of 2nd iteration of Kinematic Koffee, creator of the Name and some technical help with the 3rd iteration
 
+[**Newtonsoft Json.NET**](https://www.newtonsoft.com/json) - Used for interpreting various json files
+
 [**Programming Discussions Discord**](https://discord.gg/progdisc) - Helped with the position from rotation system
 
 ***
