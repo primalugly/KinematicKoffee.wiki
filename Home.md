@@ -2,7 +2,8 @@ Welcome to the KinematicKoffee wiki!
 
 
 Credits:
-**Primalugly** - Creator of 1st and 3rd(current) iterations of Kinematic Koffee
+
+[**Primalugly**](https://github.com/primalugly) - Creator of 1st and 3rd(current) iterations of Kinematic Koffee
 
 **TheNuclearNexus** - Creator of 2nd iteration of Kinematic Koffee, creator of the Name and some technical help with the 3rd iteration
 
