@@ -5,7 +5,7 @@
 
 Below is an exmaple of the program in use
 
-![](https://user-images.githubusercontent.com/41960298/143532329-4d7dedbe-2958-415b-a7f4-985651d6c4f6.png)
+![](https://user-images.githubusercontent.com/41960298/143535431-11db2e43-b8ee-49c0-888f-b146f2760d04.png)
 
 The following is a breakdown of what everything seen does.
 
