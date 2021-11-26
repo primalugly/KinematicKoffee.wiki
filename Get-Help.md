@@ -1,1 +1,1 @@
-sdf
+[https://discord.gg/UZ7JU2jCqN](https://discord.gg/UZ7JU2jCqN)
