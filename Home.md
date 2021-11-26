@@ -4,7 +4,9 @@ Welcome to the Kinematic Koffee wiki!
 
 ***
 
-Root Pages:
+Pages/Links to know:
+
+[Download](https://github.com/primalugly/KinematicKoffee/releases/latest)
 
 [Kinematic Koffee Use](https://github.com/primalugly/KinematicKoffee/wiki/Kinematic-Koffee-Use)
 
