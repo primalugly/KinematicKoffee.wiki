@@ -32,7 +32,7 @@ for an example, where "kiko" is the `namespace`, "test_model" is the `model name
 
 ```
 execute as @e[type=minecraft:marker,tag=kiko.test_model.root,tag=tag=kiko.animation.test_animation] at @s run function kiko:animations/test_model/test_animation/stop
-``'
+```
 
 ***
 
