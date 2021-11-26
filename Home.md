@@ -3,6 +3,14 @@
 
 Welcome to the KinematicKoffee wiki!
 
+Root Pages:
+
+[Kinematic Koffee Use](https://github.com/primalugly/KinematicKoffee/wiki/Kinematic-Koffee-Use)
+
+[In game output use](https://github.com/primalugly/KinematicKoffee/wiki/In-game-output-use)
+(how to use the exported product in minecraft java edition)
+
+[Tied Functions](https://github.com/primalugly/KinematicKoffee/wiki/Tied-Functions)
 
 Credits:
 
