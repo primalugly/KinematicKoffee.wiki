@@ -5,5 +5,5 @@
 - Have cubes with:
 - - More than 1 rotation in any given axis
 - - Have a rotation that is not a multiple of 22.5
-- - Have a rotation greater than 90°
+- - Have a rotation greater than 45° or less than -45°
 - - Have size values that are not whole numbers
