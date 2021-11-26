@@ -2,6 +2,10 @@ In order to summon the generated model, the player must run the function `functi
 
 ***
 
+In order to kill the generated model, the player must target the model with `type=minecraft:marker,tag=(namespace).(model name).root` and run the function `function (namespace):animations/(model name)/kill`
+
+***
+
 In order to allow the generated model to start doing a specific animation, the player must target the model with `type=minecraft:marker,tag=(namespace).(model name).root`, then run the function `(namespace):animations/(model name)/(animation)/start` at the entity
 
 for an example, where "kiko" is the `namespace`, "test_model" is the `model name` and "test_animation" is the `animation name`
@@ -19,3 +23,15 @@ for an example, where "kiko" is the `namespace`, "test_model" is the `model name
 ```
 execute as @e[type=minecraft:marker,tag=kiko.test_model.root,tag=tag=kiko.animation.test_animation] at @s run function kiko:animations/test_model/test_animation/tick
 ```
+
+***
+
+In order to stop a model doing a specific animation, the player must target the model with `type=minecraft:marker,tag=(namespace).(model name).root,tag=(namespace).animation.(animation name)`, then run the function `(namespace):animations/(model name)/(animation)/stop` at the entity
+
+for an example, where "kiko" is the `namespace`, "test_model" is the `model name` and "test_animation" is the `animation name`
+
+```
+execute as @e[type=minecraft:marker,tag=kiko.test_model.root,tag=tag=kiko.animation.test_animation] at @s run function kiko:animations/test_model/test_animation/stop
+``
+
+***
