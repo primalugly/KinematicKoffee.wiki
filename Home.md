@@ -1,3 +1,6 @@
+![](https://user-images.githubusercontent.com/41960298/143529505-4e10b15b-3275-4ccc-850d-88beca65856d.png)
+
+
 Welcome to the KinematicKoffee wiki!
 
 
