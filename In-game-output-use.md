@@ -6,7 +6,9 @@ In order to allow the generated model to start doing a specific animation, the p
 
 for an example, where "kiko" is the `namespace`, "test_model" is the `model name` and "test_animation" is the `animation name`
 
-```execute as @e[type=minecraft:marker,tag=kiko.test_model.root] at @s run function kiko:animations/test_model/test_animation/start```
+```
+execute as @e[type=minecraft:marker,tag=kiko.test_model.root] at @s run function kiko:animations/test_model/test_animation/start
+```
 
 ***
 
@@ -14,4 +16,6 @@ In order to allow the generated model to do a specific animation, the player mus
 
 for an example, where "kiko" is the `namespace`, "test_model" is the `model name` and "test_animation" is the `animation name`, while the command is being ran in a Always Active Repeating Command Block
 
-```execute as @e[type=minecraft:marker,tag=kiko.test_model.root,tag=tag=kiko.animation.test_animation] at @s run function kiko:animations/test_model/test_animation/tick```
+```
+execute as @e[type=minecraft:marker,tag=kiko.test_model.root,tag=tag=kiko.animation.test_animation] at @s run function kiko:animations/test_model/test_animation/tick
+```
