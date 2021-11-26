@@ -110,7 +110,7 @@ Keeping this setting enabled causes position of the model to update as fast as p
 
 Disabling it reduces performance impact but causes the position and rotation of some bones to lag behind others.
 
-Enabled is recommended for things such as entities that a small amount will exist of.
+Enabled is recommended for things such as entities that a small amount will exist of like bosses or minibosses.
 
 Disabled is recommended for things such as anything stationary  that does not need to update its rotation frequently or for mobs that will exist in a large quantity
 
