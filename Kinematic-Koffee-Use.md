@@ -102,3 +102,16 @@ The `Output folder` determines where the program generates the datapack and reso
 [``Tied Functions`` can be read on in detail here.](https://github.com/primalugly/KinematicKoffee/wiki/Tied-Functions) Tied functions are optional and the program will properly run without them.
 
 ***
+*Area Effect Cloud Interpolation*
+
+`Area Effect Cloud Interpolation` is a technical setting that determines weather or not the armorstands that display the model ride an area effect cloud. 
+
+Keeping this setting enabled causes position of the model to update as fast as possible and keeps the rotation of the model accurate to what it is set to. 
+
+Disabling it reduces performance impact but causes the position and rotation of some bones to lag behind others.
+
+Enabled is recommended for things such as entities that a small amount will exist of.
+
+Disabled is recommended for things such as anything stationary  that does not need to update its rotation frequently or for mobs that will exist in a large quantity
+
+***
