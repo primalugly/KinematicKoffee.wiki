@@ -1,5 +1,4 @@
 **BEDROCK MODELS BEING CREATED IN BLOCK BENCH FOR KINEMATIC KOFFEE CANNOT:**
-- Use Per-face UV
 - Have a texture size that is not a power of 16
 - Have bones that relative to their pivot include blocks that span more than 24 voxels in the X/Y/Z
 - Have cubes with:
