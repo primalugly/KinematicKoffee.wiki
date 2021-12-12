@@ -2,6 +2,8 @@
 
 Welcome to the Kinematic Koffee wiki!
 
+Kinematic Koffee is a C# Winforms program that converts Minecraft Bedrock Models and Animations to Java Models and functions as a Datapack and Resourcepack for Minecraft Java edition 1.17+
+
 ***
 
 Pages/Links to know:
