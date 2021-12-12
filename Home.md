@@ -11,11 +11,8 @@ Kinematic Koffee is a C# Winforms program that converts Minecraft Bedrock Models
 Pages/Links to know:
 
 Limitations for:
-
 - [Models](https://github.com/primalugly/KinematicKoffee/wiki/Model-Limitations)
-
 - [Textures](https://github.com/primalugly/KinematicKoffee/wiki/Texture-Limitations)
-
 - [Animations](https://github.com/primalugly/KinematicKoffee/wiki/Animation-Limitations)
 
 [Download](https://github.com/primalugly/KinematicKoffee/releases/latest)
