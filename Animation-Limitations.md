@@ -1,6 +1,5 @@
 **BEDROCK ANIMATIONS BEING CREATED IN BLOCK BENCH FOR KINEMATIC KOFFEE CANNOT:**
-- Use smooth interpolations (output should work, but it will not be smooth)
-- Use scaling (will output properly, but no scale changes will be applied)
+- Use smooth interpolation
 
 **RECOMENDATIONS AND THINGS TO NOTE**
 - While rotation from a parent's bone in animation will apply, it will not apply in the same way blockbench shows
