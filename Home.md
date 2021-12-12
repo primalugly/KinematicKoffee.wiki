@@ -17,7 +17,7 @@ Pages/Links to know:
 
 [Tied Functions](https://github.com/primalugly/KinematicKoffee/wiki/Tied-Functions)
 
-[Where to get help for Kinematic Koffee](https://github.com/primalugly/KinematicKoffee/wiki/Where-to-get-help)
+[Where to get help for Kinematic Koffee](https://discord.gg/yWC9EYMDM2)
 
 [Known Bugs](https://github.com/primalugly/KinematicKoffee/wiki/Known-Bugs)
 
