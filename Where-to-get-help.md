@@ -1,1 +1,1 @@
-[Official Discord: https://discord.gg/UZ7JU2jCqN](https://discord.gg/UZ7JU2jCqN)
+[Official Discord: https://discord.gg/yWC9EYMDM2](https://discord.gg/yWC9EYMDM2)
