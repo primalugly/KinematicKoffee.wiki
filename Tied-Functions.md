@@ -81,7 +81,7 @@ Where `arm2` is the name of a bone, `rotate` is the name of an animation, and wh
 		"animation_name": "kikoarg:all",
 		"bones":{
 				"kikoarg:root":{
-					"scripts":[
+					"functions":[
 						{
 							"function": "kiko:testscipts/script1"
 						}	
