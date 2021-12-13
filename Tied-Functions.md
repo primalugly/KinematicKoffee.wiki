@@ -1,4 +1,4 @@
-For Kinematic Koffee, "Tied Functions" refer to .mcfunction files that are as and at a specific animating bone at any given frame during an animation.
+For Kinematic Koffee, "Tied Functions" refer to commands that are as and at a specific animating bone at any given frame during an animation.
 
 Users can set Tied Functions via the use of a json file.
 
@@ -28,15 +28,15 @@ the json file is to be set up like so
                             "frame_start": 1.50,
                             "frame_end": 2.50,
                             "position":[1,1,1],
-                            "function": "mydatapack:tied_functions/tied_function_1"
+                            "command": "function mydatapack:tied_functions/tied_function_1"
                         },  -Here the user can set the frame to start running, the frame to stop running,
                             -the position relative to the bone and it's rotation, and the function to run,
                             -frame_start and frame_end are set in how many seconds, "position" is distance in whole
-                            -blocks, and "function" is the function to run.
+                            -blocks, and "command" is the command to run.
                             -
-                            -all of these aside from "function" are optional
+                            -all of these aside from "command" are optional
 
-                        {"function": "mydatapack:tied_functions/tied_function_2"}
+                        {"command": "function mydatapack:tied_functions/tied_function_2"}
                             -here is an example of a tied function with only the
                             -the function value.
                     ]
@@ -55,7 +55,7 @@ the json file is to be set up like so
 
 Below is an functioning example of the a tied functions file.
 
-Where `arm2` is the name of a bone, `rotate` is the name of an animation, and where `kiko:testcripts/script1` and `kiko:testcripts/script2` are the name of Minecraft Java functions.
+Where `arm2` is the name of a bone, `rotate` is the name of an animation, and where `kiko:testcripts/script2` is the name of Minecraft Java function.
 
 ```
 {
@@ -68,10 +68,10 @@ Where `arm2` is the name of a bone, `rotate` is the name of an animation, and wh
 					{
 					"frame_start":3.25,
 					"frame_end":6.34,
-					"function": "kiko:testscipts/script1"
+					"command": "say h"
 					},
 					{
-					"function": "kiko:testscipts/script2"	
+					"command": "kiko:testscipts/script2"	
 					}	
 					]
 				}
@@ -83,7 +83,7 @@ Where `arm2` is the name of a bone, `rotate` is the name of an animation, and wh
 				"kikoarg:root":{
 					"functions":[
 						{
-							"function": "kiko:testscipts/script1"
+							"command": "kiko:testscipts/script1"
 						}	
 					]
 				}
