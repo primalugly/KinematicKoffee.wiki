@@ -1,5 +1,7 @@
 In order to summon the generated model, the player must run the function `function (namespace):animations/(model name)/create`
 
+Models are summoned as a marker as a root of the model with armorstands for each bone. The armorstand will be riding an area effect cloud dependent on weather or not Area Effect Cloud interpolation was left on
+
 ***
 
 In order to kill the generated model, the player must target the model with `type=minecraft:marker,tag=(namespace).(model name).root` and run the function `function (namespace):animations/(model name)/kill`
