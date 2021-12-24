@@ -25,16 +25,19 @@ the json file is to be set up like so
                               -to make the function run at the root of the model.       
                     "functions":[
                         {
+                            "frame" : 1,
                             "frame_start": 1.50,
                             "frame_end": 2.50,
                             "position":[1,1,1],
                             "command": "function mydatapack:tied_functions/tied_function_1"
-                        },  -Here the user can set the frame to start running, the frame to stop running,
+                        },  -Here the user can set the frame to run the function at using frame or 
+                            - the frame to start running, the frame to stop running,
                             -the position relative to the bone and it's rotation, and the function to run,
                             -frame_start and frame_end are set in how many seconds, "position" is distance in whole
                             -blocks, and "command" is the command to run.
                             -
                             -all of these aside from "command" are optional
+                            -frame_start and frame_end overwrite frame
 
                         {"command": "function mydatapack:tied_functions/tied_function_2"}
                             -here is an example of a tied function with only the
