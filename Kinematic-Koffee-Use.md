@@ -115,3 +115,7 @@ Enabled is recommended for things such as entities that a small amount will exis
 Disabled is recommended for things such as anything stationary  that does not need to update its rotation frequently or for mobs that will exist in a large quantity
 
 ***
+
+**
+To note: if a user is adding a new animated model to a datapack that already uses Kinematic Koffee, the user will have to manually merge functions/animations/load
+**
