@@ -31,7 +31,6 @@ Limitations for:
 ***
 
 Roadmap (planned features):
-- Change tied functions to support commands and not just functions
 - Allow model sizes greater than 25 cubes
 - Allow cube rotations greater than 45° or less than -45°
 - Support smooth interpolation
